@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SignBeam — LED Banner Scroller Support</title>
+  <style>
+    :root {
+      --bg: #07090d;
+      --card: #111621;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #eef2f7;
+      --muted: #98a4b8;
+      --accent: #00f5a0;
+      --cyan: #00e5ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 48px 20px 72px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #04130d;
+      background: linear-gradient(90deg, var(--cyan), var(--accent));
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 38px;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 12px;
+      color: #ffffff;
+    }
+    p, li {
+      color: #cfd8e6;
+      font-size: 15px;
+      margin: 0 0 8px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <span class="pill">iOS 17+ • Offline LED &amp; Clean Signboard</span>
+      <h1>SignBeam</h1>
+      <p class="subtitle">Turn your iPhone into a crisp 120Hz LED banner scroller or clean big-text signboard for concerts, airport pickups, bars, and everyday moments.</p>
+    </div>
+
+    <div class="card">
+      <h2>Highlights</h2>
+      <ul>
+        <li><strong>LED &amp; Clean Modes</strong> — Switch seamlessly between LED Dot Matrix, Pixel Grid, and crisp Clean Big Text with solid or gradient backgrounds.</li>
+        <li><strong>Landscape &amp; Portrait + Vertical Text</strong> — Rotate freely in fullscreen and toggle horizontal or top-to-bottom vertical text.</li>
+        <li><strong>Concert-Ready Controls</strong> — Tap to pause, double-tap to exit, swipe left/right to switch saved favorites, and auto max-brightness with automatic restore.</li>
+        <li><strong>Export MP4 &amp; GIF</strong> — Share looping LED animations natively with zero watermarks.</li>
+        <li><strong>100% Offline &amp; Private</strong> — No ads, no subscriptions, no tracking.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Support &amp; Feedback</h2>
+      <p>Have a question, feature request, or bug report? Reach out directly by email:</p>
+      <p><a href="mailto:sysco0311@126.com">sysco0311@126.com</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Privacy</h2>
+      <p>SignBeam collects zero personal data. Read our full <a href="./privacy.html">Privacy Policy</a>.</p>
+    </div>
+
+    <div class="footer">© 2026 SignBeam. All rights reserved.</div>
+  </div>
+</body>
+</html>
