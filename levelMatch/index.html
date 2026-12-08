@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — LevelMatch</title>
+  <style>
+    :root {
+      --bg: #07090d;
+      --card: #111621;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #eef2f7;
+      --muted: #98a4b8;
+      --accent: #10e89a;
+      --cyan: #00c7f5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 40px 20px 72px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #04130d;
+      background: linear-gradient(90deg, var(--cyan), var(--accent));
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 32px; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+    h2 { font-size: 18px; margin: 0 0 10px; color: #ffffff; }
+    p, li { color: #cfd8e6; font-size: 15px; margin: 0 0 10px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">App Support</span>
+    <h1>LevelMatch</h1>
+    <p class="meta">Audio Volume Matcher, Pink Noise Generator &amp; L/R Channel Check for iOS</p>
+
+    <div class="card">
+      <h2>Quick Start</h2>
+      <p>1. Play Pink Noise on Device A and keep your iPhone in a fixed spot.<br />
+      2. Tap <strong>Start Mic</strong> and then <strong>Lock Target A</strong>.<br />
+      3. Switch to Device B playing the same Pink Noise and adjust its volume until Δ hits <strong>0.0 dB</strong>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Privacy &amp; Contact</h2>
+      <p>LevelMatch works 100% offline with zero data collection. Read our <a href="./privacy.html">Privacy Policy</a>.</p>
+      <p>Need help or have feedback? Email us at <a href="mailto:clearboxhub@outlook.com">clearboxhub@outlook.com</a>.</p>
+    </div>
+  </div>
+</body>
+</html>
