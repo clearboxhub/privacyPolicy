@@ -13,10 +13,11 @@
     <h2>1. On-Device Processing &amp; Zero Data Collection</h2>
     <p>CleanMint analyzes your photo library directly on your device using Apple frameworks (PhotoKit, Vision, AVFoundation). CleanMint has no user accounts, no analytics or advertising SDKs, and no developer servers. We never collect, upload, sell, or share your photos, videos, metadata, or personal information.</p>
 
-    <h2>2. Local Storage, Cache &amp; Deletion</h2>
+    <h2>2. Local Storage, Cache &amp; Free Quota Records</h2>
     <ul>
-      <li><strong>Analysis Cache:</strong> Image feature fingerprints and sharpness/brightness scores are stored locally in SwiftData on your device to speed up subsequent scans. You can overwrite the cache with a force rescan or remove it completely by uninstalling CleanMint.</li>
-      <li><strong>History &amp; Keep Forever List:</strong> Clean history, scan history, and your Keep Forever whitelist are stored solely on your device. You can clear history or remove Keep Forever items at any time in the History tab, or delete all local data by uninstalling the app.</li>
+      <li><strong>Analysis Cache:</strong> Image feature fingerprints and sharpness/brightness scores are stored locally in SwiftData on your device to speed up subsequent scans. Resource sizes are cached in memory only. Pull down on the Clean screen to clear both caches and rebuild them as you scan.</li>
+      <li><strong>History &amp; Keep Forever List:</strong> Clean history, scan history, and your Keep Forever whitelist are stored solely in the app sandbox on your device. You can clear history or remove Keep Forever items at any time in the History tab, and uninstalling the app removes these sandbox records.</li>
+      <li><strong>Free Quota &amp; In-App Purchases:</strong> Free experience quotas record only the cumulative usage count per feature in the local device Keychain (no photos, videos, or media content are stored). These local counters may persist if you uninstall and reinstall the app. One-time Pro purchases and Restore Purchases are processed directly by Apple App Store.</li>
     </ul>
 
     <h2>3. iCloud Photos &amp; System Behavior</h2>
@@ -35,7 +36,7 @@
     <hr />
     <h2>隐私政策（简体中文摘要）</h2>
     <p>CleanMint 在您的设备本地使用苹果系统框架（PhotoKit、Vision、AVFoundation）完成相册分析与本地瘦身。应用无需登录账号、不含任何第三方统计或广告 SDK，绝不收集、上传或共享您的照片、视频及个人数据。</p>
-    <p>分析缓存、清理与扫描历史及永久保留名单仅存储于本机，您可随时在应用「记录」页清空或移出，卸载应用后所有本机数据将随之清除。扫描与本地瘦身不主动下载 iCloud 云端原片；当您主动全屏预览云端照片或视频时，iOS 系统可能通过苹果 iCloud 加载该文件，开发者不接触任何数据。您可随时在系统「设置 &rarr; 隐私与安全性 &rarr; 照片 &rarr; CleanMint」中调整或撤销授权。</p>
+    <p>分析缓存、清理与扫描历史及永久保留名单仅存储于本机应用沙盒，您可随时在应用「记录」页清空或移出，卸载应用后上述沙盒数据将随之清除。免费体验额度仅记录各功能的累计使用数量并保存在设备本地钥匙串（Keychain）中，不包含任何照片、视频或其内容，卸载并重新安装应用后该额度记录可能仍然保留；一次性买断购买及恢复购买由 Apple App Store 处理。扫描与本地瘦身不主动下载 iCloud 云端原片；当您主动全屏预览云端照片或视频时，iOS 系统可能通过苹果 iCloud 加载该文件，开发者不接触任何数据。您可随时在系统「设置 &rarr; 隐私与安全性 &rarr; 照片 &rarr; CleanMint」中调整或撤销授权。</p>
     <p><a href="./">Back to Support / 返回技术支持</a></p>
   </main>
 </body>
